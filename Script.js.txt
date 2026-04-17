@@ -1,0 +1,64 @@
+document.addEventListener('DOMContentLoaded', () => {
+  const conditionDropdown = document.getElementById('condition');
+  const traditionDropdown = document.getElementById('tradition');
+  const getRemediesButton = document.getElementById('getRemedies');
+  const remediesList = document.getElementById('remediesList');
+  const remediesContainer = document.getElementById('remediesContainer');
+
+  // Load JSON data
+  fetch('remedies.json')
+    .then(response => response.json())
+    .then(data => {
+      populateConditions(data);
+      getRemediesButton.addEventListener('click', () => showRemedies(data));
+    });
+
+  // Populate conditions in the dropdown
+  function populateConditions(data) {
+    Object.keys(data.conditions).forEach(condition => {
+      const option = document.createElement('option');
+      option.value = condition;
+      option.textContent = condition.replace(/_/g, ' ').toUpperCase();
+      conditionDropdown.appendChild(option);
+    });
+
+    conditionDropdown.addEventListener('change', () => populateTraditions(data));
+  }
+
+  // Populate traditions based on selected condition
+  function populateTraditions(data) {
+    traditionDropdown.innerHTML = ''; // Clear previous options
+    const selectedCondition = conditionDropdown.value;
+
+    if (data.conditions[selectedCondition]) {
+      Object.keys(data.conditions[selectedCondition]).forEach(tradition => {
+        if (tradition !== 'simple_recipe' && tradition !== 'disclaimer') {
+          const option = document.createElement('option');
+          option.value = tradition;
+          option.textContent = tradition.replace(/_/g, ' ').toUpperCase();
+          traditionDropdown.appendChild(option);
+        }
+      });
+    }
+  }
+
+  // Show remedies based on user selections
+  function showRemedies(data) {
+    remediesList.innerHTML = ''; // Clear previous remedies
+    remediesContainer.style.display = 'none'; // Hide container
+
+    const selectedCondition = conditionDropdown.value;
+    const selectedTradition = traditionDropdown.value;
+
+    if (data.conditions[selectedCondition] && data.conditions[selectedCondition][selectedTradition]) {
+      const remedies = data.conditions[selectedCondition][selectedTradition];
+
+      remediesContainer.style.display = 'block'; // Show container
+      remedies.forEach(remedy => {
+        const listItem = document.createElement('li');
+        listItem.textContent = remedy;
+        remediesList.appendChild(listItem);
+      });
+    }
+  }
+});

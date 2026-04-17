@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remedies Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Remedies Bot</h1>
+    <label for="condition">Select a Condition:</label>
+    <select id="condition" class="dropdown"></select>
+
+    <label for="tradition">Select a Tradition:</label>
+    <select id="tradition" class="dropdown"></select>
+
+    <button id="getRemedies">Get Remedies</button>
+
+    <div id="remediesContainer">
+      <h2>Remedies:</h2>
+      <ul id="remediesList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

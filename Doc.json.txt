@@ -1,0 +1,84 @@
+{
+  "conditions": {
+    "flu": {
+      "arab_islamic": [
+        "Drink warm water with honey + black seed oil (habbat al barakah) 3x daily",
+        "Steam inhalation with olive oil + eucalyptus leaves",
+        "Rest + recite Al-Fatiha for 7 days (spiritual immune support)"
+      ],
+      "tcm": [
+        "Yin Qiao San (honeysuckle + forsythia) for early flu",
+        "Ginger + scallion + brown sugar decoction",
+        "Acupuncture LI4 (Hegu) + LU7 (Lieque)"
+      ],
+      "african": [
+        "Bitter kola + honey paste (West Africa)",
+        "Lemongrass + moringa leaf tea",
+        "Steam bath with eucalyptus and mugwort leaves"
+      ],
+      "asian_ayurveda": [
+        "Kadha (turmeric, ginger, black pepper, tulsi, honey)",
+        "Nasya oil in nostrils",
+        "Golden milk (haldi doodh) before bed"
+      ],
+      "simple_recipe": "Boil dried orange peels + lemon juice + hibiscus (karkadee) + pinch of honey + pinch of salt. Drink warm."
+    },
+
+    "common_cold": {
+      "arab_islamic": [
+        "Ajwa dates + warm milk",
+        "Soul soup (shorbat adas with cumin and turmeric)"
+      ],
+      "tcm": [
+        "Fresh ginger tea",
+        "Avoid dairy and cold drinks"
+      ],
+      "african": [
+        "Baobab fruit pulp + honey",
+        "Ginger + garlic + lemon (African fire cider)"
+      ],
+      "asian": [
+        "Tulsi (holy basil) tea with cardamom",
+        "Steam with camphor"
+      ]
+    },
+
+    "headache": {
+      "arab_islamic": [
+        "Cold compress with rose water + vinegar on forehead",
+        "Black seed oil rubbed on temples"
+      ],
+      "tcm": [
+        "Acupuncture GB20 (Fengchi)",
+        "Peppermint oil on temples"
+      ],
+      "african": [
+        "Chewing fresh ginger root",
+        "Clove powder paste on forehead"
+      ],
+      "asian": [
+        "Brahmi + jatamansi powder in warm water",
+        "Shirodhara (oil dripping on forehead)"
+      ]
+    },
+
+    "stomach_infection": {
+      "arab_islamic": [
+        "Prophetic medicine: 1 tsp black seed honey 3x/day",
+        "Cumin + carom seeds boiled water"
+      ],
+      "tcm": [
+        "Bao He Wan (for food stagnation)",
+        "Warm water with salt + sugar (oral rehydration)"
+      ],
+      "african": [
+        "Neem leaf tea (bitter but effective)",
+        "Unripe plantain peel powder in water"
+      ],
+      "asian": [
+        "Jeera water + asafoetida (hing)",
+        "Ginger + lemon + rock salt"
+      ]
+    }
+  }
+}
